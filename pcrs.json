@@ -3,6 +3,14 @@
     {
       "environment": "qa",
       "version": "0.24.0",
+      "commit": "2b84c808a7a96d5e2459e2e43ce8566d34b19999",
+      "image_digest": "sha256:b4b7d328dee07b9cd413634bc0e97772661347ed629585eba6938f5447799431",
+      "pcr17": "0d15bb07f392c4447d003f9d744c66cf46d8336d74f66a025e1b40d8e55b6b2ab95f7202511e599b7758441585607d38",
+      "released_at": "2026-12-10T08:09:16Z"
+    },
+    {
+      "environment": "qa",
+      "version": "0.24.0",
       "commit": "7cc6afd4b4bd61826f89dd9959ea61e2c976ab3d",
       "image_digest": "sha256:09735679f9f61abfe5a3803ed0474565ea83b399a43c51afa4576eefa51d1b4b",
       "pcr17": "1423f965a76b32b801739dd4dc81b2d426cae9032ad4d8debe6619016629ac6ca762412b2e4d62153463773ccea5b8fd",
