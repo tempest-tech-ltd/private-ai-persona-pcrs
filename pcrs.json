@@ -1,6 +1,14 @@
 {
   "releases": [
     {
+      "environment": "prod",
+      "version": "0.25.0",
+      "commit": "b54345b337a9ce8fc37c85f2b81bd6b0767f580c",
+      "image_digest": "sha256:08d219ed4b3fd632ba2f3affc1bdeac1fbbc57065fa4c3f34b81468ec769bc3a",
+      "pcr17": "0c1e84735eac630f3eb75b9e7f72efc1b6c44f1e0693910bc9045ba172358bcddab1c1d38e8e7deaffa511b01be95ff6",
+      "released_at": "2026-12-10T11:43:39Z"
+    },
+    {
       "environment": "qa",
       "version": "0.25.0",
       "commit": "b54345b337a9ce8fc37c85f2b81bd6b0767f580c",
